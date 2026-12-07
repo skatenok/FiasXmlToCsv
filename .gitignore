@@ -1,0 +1,26 @@
+# Данные ФИАС (не коммитим)
+*.XML
+*.xml
+*.csv
+*.error.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / ОС
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Бинарные утилиты
+*.exe
+
+# Секреты (не коммитим)
+.github_token
+.env
+.env.*
+*.token
